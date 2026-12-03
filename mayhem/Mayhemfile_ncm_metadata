@@ -1,0 +1,8 @@
+project: savantenvs/ncmdump
+target: ncm_metadata
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+cmds:
+  - cmd: /mayhem/build/fuzz/ncm_metadata_fuzzer
+    libfuzzer: true
+    timeout: 5
